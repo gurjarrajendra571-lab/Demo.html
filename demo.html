@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reels Bundle Demo</title>
+
+    <style>
+        body{
+            background:#0b0b0b;
+            color:white;
+            font-family:sans-serif;
+            text-align:center;
+            padding:20px;
+        }
+
+        h1{color:#ffd700;}
+
+        .timer{
+            font-size:28px;
+            background:#ff0000;
+            padding:12px;
+            display:inline-block;
+            border-radius:8px;
+            margin:15px 0;
+            font-weight:bold;
+        }
+
+        video{
+            width:300px;
+            margin:15px 0;
+            border-radius:10px;
+        }
+
+        .buybtn{
+            display:inline-block;
+            margin-top:25px;
+            padding:15px 30px;
+            background:#00ff95;
+            color:black;
+            font-size:22px;
+            font-weight:bold;
+            text-decoration:none;
+            border-radius:10px;
+        }
+
+        .note{
+            color:#ff9d00;
+            margin-top:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🔥 Viral Reels Bundle Demo</h1>
+
+<div class="timer">
+⏳ Offer ends in: <span id="countdown">30:00</span>
+</div>
+
+<p class="note">Offer ke baad price ₹990 ho jayega</p>
+
+<br>
+
+<video controls>
+    <source src="(1)digishopers.com.mp4" type="video/mp4">
+</video>
+
+<video controls>
+    <source src="Jab_rishta_nibhaane_ki_aukat_na....mp4" type="video/mp4">
+</video>
+
+<video controls>
+    <source src="Satisfying Reels (6).mp4" type="video/mp4">
+</video>
+
+<br>
+
+<a href="https://TUMHARI-MAIN-SITE.netlify.app" class="buybtn">
+👉 Buy Full Bundle Now
+</a>
+
+<script>
+let time = 30 * 60;
+
+setInterval(()=>{
+    let minutes = Math.floor(time/60);
+    let seconds = time%60;
+
+    if(seconds<10) seconds="0"+seconds;
+
+    document.getElementById("countdown").innerText = minutes+":"+seconds;
+
+    if(time>0){
+        time--;
+    }
+},1000);
+</script>
+
+</body>
+</html>
